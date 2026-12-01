@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Re:Wire is a second-hand electronic components marketplace connecting people who need parts with people who have unused components to sell. Find it. Fix it. Reuse it." />
+  <title>Re:Wire — Give electronics a second life</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom Favicon (SVG Data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23176B4D'/%3E%3Cpath d='M10 12h7a4 4 0 0 1 0 8h-3' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3Cpath d='M16 17l-2.5 3L16 23' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='10' cy='12' r='2' fill='%23E8F3ED'/%3E%3Ccircle cx='22' cy='12' r='1.75' fill='%232D966B'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip to main content link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================
+       2. NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Re:Wire Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="9" fill="#176B4D" />
+            <!-- Circuit trace + circular reuse loop -->
+            <path d="M9.5 11.5H17.5C20.2614 11.5 22.5 13.7386 22.5 16.5C22.5 19.2614 20.2614 21.5 17.5 21.5H13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M15.75 18.75L13 21.5L15.75 24.25" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="9.5" cy="11.5" r="2.25" fill="#E8F3ED" />
+            <circle cx="9.5" cy="21.5" r="1.75" fill="#2D966B" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">Re:<span class="brand-accent">Wire</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#join-community" class="btn btn-primary btn-nav">Join the Community</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-links">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#how-it-works" class="mobile-nav-link">How It Works</a></li>
+          <li><a href="#features" class="mobile-nav-link">Features</a></li>
+          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="#join-community" class="btn btn-primary btn-block mobile-cta">Join the Community</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         3. HERO SECTION
+         ========================================================= -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-tagline">
+            <span class="tagline-dot" aria-hidden="true"></span>
+            <span>Find it. Fix it. Reuse it.</span>
+          </div>
+
+          <h1 class="hero-title">Give electronics a second life.</h1>
+
+          <p class="hero-description">
+            Find the electronic components you need, give unused parts a new purpose and discover how easy it can be to repair instead of replace.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#marketplace" class="btn btn-primary btn-lg">
+              Explore Re:Wire
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-secondary btn-lg">How It Works</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="hero-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Tested &amp; identified components</span>
+            </div>
+            <div class="hero-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Repair guides &amp; part requests</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img
+              src="assets/images/hero-components.jpg"
+              alt="Collection of electronic components including a motherboard, graphics card, DDR4 RAM sticks, M.2 SSD, and repair tools"
+              width="800"
+              height="600"
+              loading="eager"
+            />
+            <div class="hero-floating-badge">
+              <div class="floating-badge-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <line x1="9" y1="1" x2="9" y2="4" />
+                  <line x1="15" y1="1" x2="15" y2="4" />
+                  <line x1="9" y1="20" x2="9" y2="23" />
+                  <line x1="15" y1="20" x2="15" y2="23" />
+                  <line x1="20" y1="9" x2="23" y2="9" />
+                  <line x1="20" y1="14" x2="23" y2="14" />
+                  <line x1="1" y1="9" x2="4" y2="9" />
+                  <line x1="1" y1="14" x2="4" y2="14" />
+                </svg>
+              </div>
+              <div>
+                <div class="floating-badge-title">Component-first marketplace</div>
+                <div class="floating-badge-subtitle">CPUs, GPUs, boards &amp; replacement parts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PROBLEM SECTION
+         ========================================================= -->
+    <section class="section problem-section" id="problem">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">The Challenge</span>
+          <h2 class="section-title">Why throw away an entire device because of one broken part?</h2>
+          <p class="section-subtitle">
+            Everyday repairs often stall before they even begin because sourcing individual electronic parts is unnecessarily difficult.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid-3">
+          <article class="info-card reveal">
+            <div class="card-icon card-icon-subtle" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                <path d="M11 8v3" />
+                <path d="M11 14h.01" />
+              </svg>
+            </div>
+            <h3 class="card-title">Hard-to-find components</h3>
+            <p class="card-text">
+              Finding specific or discontinued electronic components can be frustrating, especially on general second-hand marketplaces.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="card-icon card-icon-subtle" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                <line x1="7" y1="7" x2="7.01" y2="7" />
+              </svg>
+            </div>
+            <h3 class="card-title">Expensive replacements</h3>
+            <p class="card-text">
+              Buying brand-new components can be unnecessarily expensive when a perfectly usable second-hand alternative exists.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="card-icon card-icon-subtle" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6h18" />
+                <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+                <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+                <line x1="10" y1="11" x2="10" y2="17" />
+                <line x1="14" y1="11" x2="14" y2="17" />
+              </svg>
+            </div>
+            <h3 class="card-title">Growing electronic waste</h3>
+            <p class="card-text">
+              Many electronic devices are thrown away even though only one small component is broken or missing.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SOLUTION SECTION – WHAT IS RE:WIRE?
+         ========================================================= -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">What is Re:Wire?</span>
+          <h2 class="section-title">One platform. Endless second chances.</h2>
+          <p class="section-subtitle">
+            Re:Wire connects buyers and sellers of second-hand electronic components while providing the information and guidance needed to repair, reuse and repurpose electronics.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid-2">
+          <article class="feature-card reveal">
+            <div class="card-icon card-icon-green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+            </div>
+            <div class="feature-card-body">
+              <h3 class="card-title">Component Marketplace</h3>
+              <p class="card-text">
+                Browse second-hand electronic components, compare prices and find parts that are difficult to find elsewhere.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-icon card-icon-green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                <line x1="12" y1="8" x2="12" y2="14" />
+                <line x1="9" y1="11" x2="15" y2="11" />
+              </svg>
+            </div>
+            <div class="feature-card-body">
+              <h3 class="card-title">Component Requests</h3>
+              <p class="card-text">
+                Can't find what you're looking for? Post a request and let other users know which component you need.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-icon card-icon-green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                <line x1="8" y1="7" x2="16" y2="7" />
+                <line x1="8" y1="11" x2="14" y2="11" />
+              </svg>
+            </div>
+            <div class="feature-card-body">
+              <h3 class="card-title">Repair Guides and Manuals</h3>
+              <p class="card-text">
+                Learn how to safely remove, replace and reuse electronic components with practical guides and technical documentation.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-icon card-icon-green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <line x1="9" y1="1" x2="9" y2="4" />
+                <line x1="15" y1="1" x2="15" y2="4" />
+                <line x1="9" y1="20" x2="9" y2="23" />
+                <line x1="15" y1="20" x2="15" y2="23" />
+                <line x1="20" y1="9" x2="23" y2="9" />
+                <line x1="20" y1="14" x2="23" y2="14" />
+                <line x1="1" y1="9" x2="4" y2="9" />
+                <line x1="1" y1="14" x2="4" y2="14" />
+              </svg>
+            </div>
+            <div class="feature-card-body">
+              <h3 class="card-title">Component Identification</h3>
+              <p class="card-text">
+                Find specifications, compatibility information and useful details to help identify the correct component.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. HOW IT WORKS SECTION
+         ========================================================= -->
+    <section class="section how-it-works-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">How It Works</span>
+          <h2 class="section-title">Getting started is simple.</h2>
+          <p class="section-subtitle">
+            Whether you are fixing a laptop, upgrading a desktop, or clearing out spare parts from a workshop, Re:Wire streamlines every step.
+          </p>
+        </div>
+
+        <div class="steps-timeline">
+          <div class="step-item reveal">
+            <div class="step-top">
+              <div class="step-number">1</div>
+              <div class="step-connector" aria-hidden="true">
+                <span class="connector-line"></span>
+                <svg class="connector-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 6 15 12 9 18" />
+                </svg>
+              </div>
+            </div>
+            <div class="step-card">
+              <h3 class="card-title">1. Find what you need</h3>
+              <p class="card-text">
+                Search the marketplace for the component you're looking for or post a request if it isn't available.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-item reveal">
+            <div class="step-top">
+              <div class="step-number">2</div>
+              <div class="step-connector" aria-hidden="true">
+                <span class="connector-line"></span>
+                <svg class="connector-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 6 15 12 9 18" />
+                </svg>
+              </div>
+            </div>
+            <div class="step-card">
+              <h3 class="card-title">2. Connect with others</h3>
+              <p class="card-text">
+                Discover available components and connect with people who have the parts you need.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-item reveal">
+            <div class="step-top">
+              <div class="step-number">3</div>
+            </div>
+            <div class="step-card">
+              <h3 class="card-title">3. Repair and reuse</h3>
+              <p class="card-text">
+                Use our guides and technical information to help bring your electronics back to life.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. MARKETPLACE PREVIEW
+         ========================================================= -->
+    <section class="section marketplace-section" id="marketplace">
+      <div class="container">
+        <div class="marketplace-header reveal">
+          <div>
+            <span class="section-eyebrow">Marketplace Preview</span>
+            <h2 class="section-title">Good components deserve a second chance.</h2>
+          </div>
+          <div class="prototype-pill" title="Illustrative prototype listings">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            <span>Example prototype listings — not for sale</span>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-grid-4">
+          <!-- Product 1 -->
+          <article class="product-card reveal">
+            <div class="product-image-wrap">
+              <img
+                src="assets/images/part-cpu.jpg"
+                alt="Intel Core i7-8700 CPU desktop processor"
+                loading="lazy"
+              />
+              <span class="condition-badge">Used</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Intel Core i7-8700 CPU</h3>
+              <div class="product-meta-row">
+                <span class="product-price">&euro;65</span>
+                <span class="product-example-tag">Sample listing</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm btn-block view-component-btn"
+                data-component-id="cpu-i7-8700"
+              >
+                View Component
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card reveal">
+            <div class="product-image-wrap">
+              <img
+                src="assets/images/part-gpu.jpg"
+                alt="NVIDIA GTX 1060 6GB dual-fan graphics card"
+                loading="lazy"
+              />
+              <span class="condition-badge">Used</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">NVIDIA GTX 1060 6GB</h3>
+              <div class="product-meta-row">
+                <span class="product-price">&euro;75</span>
+                <span class="product-example-tag">Sample listing</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm btn-block view-component-btn"
+                data-component-id="gpu-gtx-1060"
+              >
+                View Component
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card reveal">
+            <div class="product-image-wrap">
+              <img
+                src="assets/images/part-ssd.jpg"
+                alt="Samsung 970 EVO 500GB M.2 NVMe SSD"
+                loading="lazy"
+              />
+              <span class="condition-badge">Used</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Samsung 970 EVO 500GB SSD</h3>
+              <div class="product-meta-row">
+                <span class="product-price">&euro;30</span>
+                <span class="product-example-tag">Sample listing</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm btn-block view-component-btn"
+                data-component-id="ssd-970-evo"
+              >
+                View Component
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card reveal">
+            <div class="product-image-wrap">
+              <img
+                src="assets/images/part-ram.jpg"
+                alt="Corsair Vengeance 16GB DDR4 RAM memory kit"
+                loading="lazy"
+              />
+              <span class="condition-badge">Used</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Corsair Vengeance 16GB DDR4 RAM</h3>
+              <div class="product-meta-row">
+                <span class="product-price">&euro;25</span>
+                <span class="product-example-tag">Sample listing</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm btn-block view-component-btn"
+                data-component-id="ram-vengeance-16gb"
+              >
+                View Component
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="marketplace-footer reveal">
+          <p class="marketplace-note">
+            These listings are illustrative examples for the Re:Wire landing page prototype and are not real products currently for sale.
+          </p>
+          <button type="button" class="btn btn-primary btn-lg" id="explore-marketplace-btn">
+            Explore the Marketplace
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. SUSTAINABILITY SECTION
+         ========================================================= -->
+    <section class="section sustainability-section" id="about">
+      <div class="container sustainability-grid">
+        <div class="sustainability-content reveal">
+          <span class="section-eyebrow">Built for Longevity</span>
+          <h2 class="section-title">Repair more. Waste less.</h2>
+          <p class="sustainability-text">
+            Every reused component is an opportunity to extend the life of an electronic device. Re:Wire encourages a more sustainable approach to technology by making second-hand components easier to find and reuse.
+          </p>
+
+          <ul class="benefits-list">
+            <li class="benefit-item">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <div>
+                <strong>Extend the lifespan of electronics.</strong>
+                <span>Keep working laptops, desktops, and electronics running years longer with targeted part swaps.</span>
+              </div>
+            </li>
+
+            <li class="benefit-item">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <div>
+                <strong>Reduce unnecessary electronic waste.</strong>
+                <span>Prevent functional hardware and rare materials from ending up in landfills prematurely.</span>
+              </div>
+            </li>
+
+            <li class="benefit-item">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <div>
+                <strong>Make repairs more affordable.</strong>
+                <span>Choose reliable second-hand parts at a fraction of brand-new replacement costs.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sustainability-visual reveal">
+          <div class="sustainability-image-frame">
+            <img
+              src="assets/images/repair-electronics.jpg"
+              alt="Technician repairing an open laptop motherboard with precision tools and multimeter at a clean workbench"
+              width="800"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. JOIN THE COMMUNITY SECTION
+         ========================================================= -->
+    <section class="section community-section" id="join-community">
+      <div class="container community-grid">
+        <div class="community-intro reveal">
+          <span class="section-eyebrow">Early Access &amp; Interest</span>
+          <h2 class="section-title">Be part of the Re:Wire movement.</h2>
+          <p class="community-text">
+            Interested in finding rare components, selling unused parts or learning how to repair your electronics? Leave your email and be among the first to hear about Re:Wire.
+          </p>
+
+          <div class="community-trust-points">
+            <div class="trust-point">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <span>Built for repair enthusiasts, students, makers &amp; technicians</span>
+            </div>
+            <div class="trust-point">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span>Help shape the features we launch first</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-form-card reveal">
+          <div class="prototype-banner" role="note">
+            <span class="prototype-badge">Prototype Demo</span>
+            <span>Simulated submission flow — entries stay in your browser session and are not sent to a backend server.</span>
+          </div>
+
+          <form id="interest-form" class="interest-form" novalidate>
+            <div class="form-group">
+              <label for="interest-name" class="form-label">
+                Name <span class="label-optional">(optional)</span>
+              </label>
+              <input
+                type="text"
+                id="interest-name"
+                name="name"
+                class="form-control"
+                placeholder="e.g. Alex Vermeulen"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="interest-email" class="form-label">
+                Email address <span class="label-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="interest-email"
+                name="email"
+                class="form-control"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+                aria-describedby="email-error"
+              />
+              <p class="form-error" id="email-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form-group">
+              <label for="interest-topic" class="form-label">
+                What interests you most?
+              </label>
+              <div class="select-wrapper">
+                <select id="interest-topic" name="interest" class="form-control form-select">
+                  <option value="Finding second-hand components.">Finding second-hand components.</option>
+                  <option value="Selling unused components.">Selling unused components.</option>
+                  <option value="Finding rare or discontinued components.">Finding rare or discontinued components.</option>
+                  <option value="Repair guides and manuals.">Repair guides and manuals.</option>
+                  <option value="Posting component requests.">Posting component requests.</option>
+                  <option value="Just interested in the concept.">Just interested in the concept.</option>
+                </select>
+                <svg class="select-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-interest-btn">
+              Register My Interest
+            </button>
+          </form>
+
+          <!-- Confirmation State (shown after valid demo submission) -->
+          <div id="interest-confirmation" class="confirmation-panel" hidden aria-live="polite">
+            <div class="confirmation-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+            <h3 class="confirmation-title">Thanks for your interest in Re:Wire!</h3>
+            <p class="confirmation-message" id="confirmation-summary"></p>
+            <div class="confirmation-demo-notice">
+              <strong>Prototype Mode Notice:</strong> This form is currently running in local demo mode. Your submission was validated and previewed locally in this browser—no data was transmitted to or stored on an external server.
+            </div>
+            <div class="confirmation-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="reset-interest-form-btn">
+                Submit another response
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       10. FOOTER
+       ========================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo" aria-label="Re:Wire Home">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="9" fill="#176B4D" />
+                <path d="M9.5 11.5H17.5C20.2614 11.5 22.5 13.7386 22.5 16.5C22.5 19.2614 20.2614 21.5 17.5 21.5H13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M15.75 18.75L13 21.5L15.75 24.25" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="9.5" cy="11.5" r="2.25" fill="#E8F3ED" />
+                <circle cx="9.5" cy="21.5" r="1.75" fill="#2D966B" />
+              </svg>
+            </span>
+            <span class="brand-wordmark">Re:<span class="brand-accent">Wire</span></span>
+          </a>
+          <p class="footer-description">
+            A second-hand electronic components marketplace making hardware repair and reuse simpler, more affordable, and more sustainable.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#marketplace">Marketplace Preview</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#join-community">Join the Community</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:hello@rewire.example">hello@rewire.example</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Mechelen &amp; Antwerp, Belgium (Placeholder)</span>
+            </li>
+          </ul>
+
+          <div class="footer-socials" aria-label="Social media placeholders">
+            <a href="#contact" class="social-link" aria-label="LinkedIn (placeholder)" title="LinkedIn (placeholder)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Instagram (placeholder)" title="Instagram (placeholder)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="GitHub (placeholder)" title="GitHub (placeholder)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Re:Wire. All rights reserved. Concept &amp; prototype landing page.</p>
+        <p class="footer-tagline">Find it. Fix it. Reuse it.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       COMPONENT PREVIEW MODAL (Prototype Interaction)
+       ========================================================= -->
+  <div class="modal-backdrop" id="component-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close component preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-content" id="modal-content">
+        <!-- Populated dynamically by js/main.js -->
+      </div>
+    </div>
+  </div>
+
+  <script defer src="js/components-data.js"></script>
+  <script defer src="js/interest-service.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
