@@ -10,7 +10,6 @@
     initActiveNavTracking();
     initRevealAnimations();
     initMarketplaceModals();
-    initInterestForm();
   });
 
   /**

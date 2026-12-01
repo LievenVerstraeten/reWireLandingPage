@@ -612,86 +612,53 @@
           </div>
         </div>
 
-        <div class="community-form-card reveal">
-          <div class="prototype-banner" role="note">
-            <span class="prototype-badge">Prototype Demo</span>
-            <span>Simulated submission flow — entries stay in your browser session and are not sent to a backend server.</span>
+        <div class="community-form-card community-external-card reveal">
+          <div class="external-form-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg>
           </div>
 
-          <form id="interest-form" class="interest-form" novalidate>
-            <div class="form-group">
-              <label for="interest-name" class="form-label">
-                Name <span class="label-optional">(optional)</span>
-              </label>
-              <input
-                type="text"
-                id="interest-name"
-                name="name"
-                class="form-control"
-                placeholder="e.g. Alex Vermeulen"
-                autocomplete="name"
-              />
-            </div>
+          <h3 class="external-form-title">Share your interest &amp; get notified</h3>
 
-            <div class="form-group">
-              <label for="interest-email" class="form-label">
-                Email address <span class="label-required" aria-hidden="true">*</span>
-              </label>
-              <input
-                type="email"
-                id="interest-email"
-                name="email"
-                class="form-control"
-                placeholder="you@example.com"
-                autocomplete="email"
-                required
-                aria-describedby="email-error"
-              />
-              <p class="form-error" id="email-error" role="alert" hidden></p>
-            </div>
+          <p class="external-form-lead">
+            Are you interested? Here is a form to show info and to sign up your email if you want to be notified when it comes out.
+          </p>
 
-            <div class="form-group">
-              <label for="interest-topic" class="form-label">
-                What interests you most?
-              </label>
-              <div class="select-wrapper">
-                <select id="interest-topic" name="interest" class="form-control form-select">
-                  <option value="Finding second-hand components.">Finding second-hand components.</option>
-                  <option value="Selling unused components.">Selling unused components.</option>
-                  <option value="Finding rare or discontinued components.">Finding rare or discontinued components.</option>
-                  <option value="Repair guides and manuals.">Repair guides and manuals.</option>
-                  <option value="Posting component requests.">Posting component requests.</option>
-                  <option value="Just interested in the concept.">Just interested in the concept.</option>
-                </select>
-                <svg class="select-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9" />
-                </svg>
-              </div>
-            </div>
-
-            <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-interest-btn">
-              Register My Interest
-            </button>
-          </form>
-
-          <!-- Confirmation State (shown after valid demo submission) -->
-          <div id="interest-confirmation" class="confirmation-panel" hidden aria-live="polite">
-            <div class="confirmation-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="20 6 9 17 4 12" />
-              </svg>
-            </div>
-            <h3 class="confirmation-title">Thanks for your interest in Re:Wire!</h3>
-            <p class="confirmation-message" id="confirmation-summary"></p>
-            <div class="confirmation-demo-notice">
-              <strong>Prototype Mode Notice:</strong> This form is currently running in local demo mode. Your submission was validated and previewed locally in this browser—no data was transmitted to or stored on an external server.
-            </div>
-            <div class="confirmation-actions">
-              <button type="button" class="btn btn-secondary btn-sm" id="reset-interest-form-btn">
-                Submit another response
-              </button>
-            </div>
+          <div class="school-project-notice" role="note">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            <span>This data will be used in a report for a school project.</span>
           </div>
+
+          <a
+            href="https://forms.gle/yBZyi7zeYqKvvWhr5"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-lg btn-block"
+            id="google-form-cta"
+          >
+            Open Google Form
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+
+          <p class="external-form-url">
+            Direct link:
+            <a href="https://forms.gle/yBZyi7zeYqKvvWhr5" target="_blank" rel="noopener noreferrer">
+              https://forms.gle/yBZyi7zeYqKvvWhr5
+            </a>
+          </p>
         </div>
       </div>
     </section>
@@ -802,7 +769,6 @@
   </div>
 
   <script defer src="js/components-data.js"></script>
-  <script defer src="js/interest-service.js"></script>
   <script defer src="js/main.js"></script>
 </body>
 </html>

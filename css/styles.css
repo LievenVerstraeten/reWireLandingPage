@@ -979,20 +979,6 @@ ul {
   box-shadow: var(--shadow-md);
 }
 
-.prototype-banner {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 12px 14px;
-  margin-bottom: 24px;
-  background-color: var(--color-surface-subtle);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  font-size: 0.8125rem;
-  line-height: 1.5;
-  color: var(--color-text-muted);
-}
-
 .prototype-badge {
   display: inline-block;
   padding: 2px 8px;
@@ -1005,130 +991,69 @@ ul {
   flex-shrink: 0;
 }
 
-.interest-form {
+.community-external-card {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 18px;
 }
 
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.form-label {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--color-text);
-}
-
-.label-optional {
-  font-weight: 400;
-  color: var(--color-text-subtle);
-}
-
-.label-required {
-  color: var(--color-primary);
-}
-
-.form-control {
-  width: 100%;
-  padding: 12px 14px;
-  font-size: 0.96875rem;
-  color: var(--color-text);
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-md);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
-}
-
-.form-control::placeholder {
-  color: var(--color-text-subtle);
-}
-
-.form-control:focus {
-  outline: none;
-  background-color: var(--color-white);
-  border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(23, 107, 77, 0.14);
-}
-
-.form-control.is-invalid {
-  border-color: var(--color-danger);
-  background-color: var(--color-danger-bg);
-}
-
-.form-error {
-  font-size: 0.84375rem;
-  font-weight: 500;
-  color: var(--color-danger);
-}
-
-.select-wrapper {
-  position: relative;
-}
-
-.form-select {
-  appearance: none;
-  padding-right: 40px;
-  cursor: pointer;
-}
-
-.select-chevron {
-  position: absolute;
-  right: 14px;
-  top: 50%;
-  transform: translateY(-50%);
-  pointer-events: none;
-  color: var(--color-text-muted);
-}
-
-/* Confirmation Panel */
-.confirmation-panel {
-  text-align: center;
-  padding: 12px 4px 4px;
-}
-
-.confirmation-icon {
+.external-form-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background-color: var(--color-light-green);
-  color: var(--color-primary);
-  margin-bottom: 16px;
-}
-
-.confirmation-title {
-  font-size: 1.375rem;
-  font-weight: 800;
-  color: var(--color-text);
-  margin-bottom: 10px;
-}
-
-.confirmation-message {
-  font-size: 0.96875rem;
-  color: var(--color-text-muted);
-  margin-bottom: 18px;
-}
-
-.confirmation-demo-notice {
-  padding: 12px 14px;
+  width: 50px;
+  height: 50px;
   border-radius: var(--radius-md);
   background-color: var(--color-light-green);
-  border: 1px solid #C6DED0;
-  font-size: 0.84375rem;
-  color: var(--color-text);
-  text-align: left;
-  margin-bottom: 20px;
+  color: var(--color-primary);
 }
 
-.confirmation-actions {
+.external-form-title {
+  font-size: 1.375rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--color-text);
+}
+
+.external-form-lead {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+.school-project-notice {
   display: flex;
-  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background-color: var(--color-light-green);
+  border: 1px solid #C6DED0;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+.school-project-notice svg {
+  flex-shrink: 0;
+}
+
+.external-form-url {
+  font-size: 0.84375rem;
+  color: var(--color-text-subtle);
+  text-align: center;
+  word-break: break-all;
+}
+
+.external-form-url a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.external-form-url a:hover {
+  color: var(--color-secondary);
 }
 
 /* ==========================================================================
